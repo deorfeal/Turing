@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cascadia+Code:ital,wght@0,200..700;1,200..700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="css/swiper.css">
+    <link rel="stylesheet" href="css/fancybox.css">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <main class="main">
+            <section class="main__conversation conversation">
+                <div class="container">
+                    <div class="conversation__inner">
+                        <div class="conversation__about conversation-about">
+                            <div class="conversation-about__head conversation-head">
+                                <div class="conversation-head__titling titling">
+                                    <span class="titling__text titling__text--backgrounded">
+                                        Кто общается с вами?
+                                    </span>
+                                </div>
+                                <div class="conversation-head__icons">
+                                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <g clip-path="url(#clip0_5333_145545)">
+                                            <path
+                                                d="M2.36789 31.8945L0.0273438 31.8969L0.0507492 47.9811H16.1069V45.6406H2.38896L2.36789 31.8945Z"
+                                                fill="white" />
+                                            <path d="M45.631 45.6421H31.7305V47.9827H47.9715V31.8984H45.631V45.6421Z"
+                                                fill="white" />
+                                            <path d="M45.6311 16.206H47.9717V0H31.8359V2.34055H45.6311V16.206Z"
+                                                fill="white" />
+                                            <path
+                                                d="M0.0273438 16.2036L2.36789 16.206L2.38896 2.34055H16.1608V0H0.0507492L0.0273438 16.2036Z"
+                                                fill="white" />
+                                            <path
+                                                d="M24.0004 25.1609C24.6467 25.1609 25.1706 24.6369 25.1706 23.9906C25.1706 23.3443 24.6467 22.8203 24.0004 22.8203C23.354 22.8203 22.8301 23.3443 22.8301 23.9906C22.8301 24.6369 23.354 25.1609 24.0004 25.1609Z"
+                                                fill="white" />
+                                            <path
+                                                d="M24.0004 10.8281C23.3544 10.8281 22.8301 11.3524 22.8301 11.9984C22.8301 12.6444 23.3544 13.1687 24.0004 13.1687C24.6463 13.1687 25.1706 12.6444 25.1706 11.9984C25.1706 11.3524 24.6463 10.8281 24.0004 10.8281Z"
+                                                fill="white" />
+                                            <path
+                                                d="M24.0004 2.34055C24.6467 2.34055 25.1706 1.8166 25.1706 1.17027C25.1706 0.52395 24.6467 0 24.0004 0C23.354 0 22.8301 0.52395 22.8301 1.17027C22.8301 1.8166 23.354 2.34055 24.0004 2.34055Z"
+                                                fill="white" />
+                                            <path
+                                                d="M24.0004 48.0007C24.6467 48.0007 25.1706 47.4768 25.1706 46.8304C25.1706 46.1841 24.6467 45.6602 24.0004 45.6602C23.354 45.6602 22.8301 46.1841 22.8301 46.8304C22.8301 47.4768 23.354 48.0007 24.0004 48.0007Z"
+                                                fill="white" />
+                                            <path
+                                                d="M24.0004 34.832C23.3544 34.832 22.8301 35.3563 22.8301 36.0023C22.8301 36.6483 23.3544 37.1726 24.0004 37.1726C24.6463 37.1726 25.1706 36.6483 25.1706 36.0023C25.1706 35.3563 24.6463 34.832 24.0004 34.832Z"
+                                                fill="white" />
+                                            <path
+                                                d="M34.832 23.9984C34.832 24.6444 35.3563 25.1687 36.0023 25.1687C36.6483 25.1687 37.1726 24.6444 37.1726 23.9984C37.1726 23.3524 36.6483 22.8281 36.0023 22.8281C35.3563 22.8281 34.832 23.3524 34.832 23.9984Z"
+                                                fill="white" />
+                                            <path
+                                                d="M46.8304 22.8281C46.1844 22.8281 45.6602 23.3524 45.6602 23.9984C45.6602 24.6444 46.1844 25.1687 46.8304 25.1687C47.4764 25.1687 48.0007 24.6444 48.0007 23.9984C48.0007 23.3524 47.4764 22.8281 46.8304 22.8281Z"
+                                                fill="white" />
+                                            <path
+                                                d="M1.17027 25.1687C1.81627 25.1687 2.34055 24.6444 2.34055 23.9984C2.34055 23.3524 1.81627 22.8281 1.17027 22.8281C0.524283 22.8281 0 23.3524 0 23.9984C0 24.6444 0.524283 25.1687 1.17027 25.1687Z"
+                                                fill="white" />
+                                            <path
+                                                d="M13.1648 23.9984C13.1648 23.3524 12.6405 22.8281 11.9945 22.8281C11.3485 22.8281 10.8242 23.3524 10.8242 23.9984C10.8242 24.6444 11.3485 25.1687 11.9945 25.1687C12.6405 25.1687 13.1648 24.6444 13.1648 23.9984Z"
+                                                fill="white" />
+                                        </g>
+                                        <defs>
+                                            <clipPath id="clip0_5333_145545">
+                                                <rect width="48" height="48" fill="white" />
+                                            </clipPath>
+                                        </defs>
+                                    </svg>
+                                    <svg width="48" height="48" viewBox="0 0 48 48" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M47.5385 0.461521C45.2739 -1.80302 35.2327 4.46711 24 14.8589C12.7673 4.46711 2.7237 -1.80302 0.46152 0.461521C-1.80303 2.72607 4.46712 12.7673 14.8589 24C4.46712 35.2327 -1.80303 45.2763 0.46152 47.5385C2.72607 49.803 12.7673 43.5329 24 33.1411C35.2327 43.5329 45.2763 49.803 47.5385 47.5385C49.803 45.2739 43.5329 35.2327 33.1411 24C43.5329 12.7673 49.803 2.7237 47.5385 0.461521Z"
+                                            fill="#00FF5D" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="conversation-about__view conversation-view">
+                                <div class="conversation-view__inner">
+                                    <picture class="conversation-view__bg conversation-view__bg--left">
+                                        <img src="images/conversation-view-bg-left.png" alt="bg">
+                                    </picture>
+                                    <div class="conversation-view__text conversation-view__text--left">
+                                        <span>
+                                            Человек
+                                        </span>
+                                        <div class="conversation-view__text-decor decor">
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                        </div>
+                                    </div>
+                                    <div class="conversation-view__wrapper">
+                                        <picture class="conversation-view__img">
+                                            <img src="images/conversation-view-img.jpg" alt="img">
+                                        </picture>
+                                        <picture class="conversation-view__img">
+                                            <img src="images/conversation-view-img-ai.jpg" alt="img">
+                                        </picture>
+                                        <div class="conversation-view__decor decor">
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                        </div>
+                                    </div>
+                                    <div class="conversation-view__text conversation-view__text--right">
+                                        <span>
+                                            ИИ
+                                        </span>
+                                        <div class="conversation-view__text-decor decor">
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                            <div class="decor__item"></div>
+                                        </div>
+                                    </div>
+                                    <picture class="conversation-view__bg conversation-view__bg--right">
+                                        <img src="images/conversation-view-bg-right.png" alt="bg">
+                                    </picture>
+                                </div>
+                            </div>
+                            <div class="conversation-about__info conversation-info">
+                                <div class="conversation-info__head">
+                                    <div class="conversation-info__head-text">
+                                        как отличить ИИ от человека
+                                    </div>
+                                    <svg width="35" height="35" viewBox="0 0 35 35" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <mask id="path-1-inside-1_5333_145488" fill="white">
+                                            <path
+                                                d="M17 1C24.1797 1 30 6.8203 30 14C30 18.5069 27.7061 22.4774 24.2227 24.8096V29.167H9.77734V24.8096C6.29389 22.4774 4 18.5069 4 14C4 6.8203 9.8203 1 17 1Z" />
+                                        </mask>
+                                        <path
+                                            d="M24.2227 24.8096L23.11 23.1476L22.2227 23.7417V24.8096H24.2227ZM24.2227 29.167V31.167H26.2227V29.167H24.2227ZM9.77734 29.167H7.77734V31.167H9.77734V29.167ZM9.77734 24.8096H11.7773V23.7417L10.89 23.1476L9.77734 24.8096ZM17 1V3C23.0751 3 28 7.92487 28 14H30H32C32 5.71573 25.2843 -1 17 -1V1ZM30 14H28C28 17.8113 26.0628 21.1707 23.11 23.1476L24.2227 24.8096L25.3353 26.4715C29.3494 23.7841 32 19.2024 32 14H30ZM24.2227 24.8096H22.2227V29.167H24.2227H26.2227V24.8096H24.2227ZM24.2227 29.167V27.167H9.77734V29.167V31.167H24.2227V29.167ZM9.77734 29.167H11.7773V24.8096H9.77734H7.77734V29.167H9.77734ZM9.77734 24.8096L10.89 23.1476C7.9372 21.1707 6 17.8113 6 14H4H2C2 19.2024 4.65058 23.7841 8.66469 26.4715L9.77734 24.8096ZM4 14H6C6 7.92487 10.9249 3 17 3V1V-1C8.71573 -1 2 5.71573 2 14H4Z"
+                                            fill="#D1CADC" mask="url(#path-1-inside-1_5333_145488)" />
+                                        <path
+                                            d="M11.2227 31.0547H22.7782V31.0547C22.7782 32.6502 21.4848 33.9436 19.8893 33.9436H14.1115C12.5161 33.9436 11.2227 32.6502 11.2227 31.0547V31.0547Z"
+                                            fill="#D1CADC" />
+                                        <circle cx="16.9998" cy="16.1658" r="2.86111" fill="#D1CADC" stroke="#D1CADC"
+                                            stroke-width="1.5" />
+                                        <rect x="16" y="19" width="2" height="9" fill="#D1CADC" />
+                                    </svg>
+                                </div>
+                                <div class="conversation-info__inner">
+                                    <p class="conversation-info__text">
+                                        <span>
+                                            [паттерны ответов]:
+                                        </span>
+                                        ИИ часто демонстрирует характерные речевые шаблоны и избыточную вежливость.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="conversation-about__navigation navigation">
+                                <ul class="navigation__list navigation-list">
+                                    <li class="navigation-list__item">
+                                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path fill-rule="evenodd" clip-rule="evenodd"
+                                                d="M39.9991 24C45.5079 24 50.5615 25.6994 54.276 28.5295C57.9919 31.3607 60.4436 35.3997 60.4436 40C60.4436 44.6003 57.9919 48.6393 54.276 51.4705C50.5615 54.3006 45.5079 56 39.9991 56C34.4904 56 29.4367 54.3006 25.7222 51.4705C22.0064 48.6393 19.5547 44.6003 19.5547 40C19.5547 35.3997 22.0064 31.3607 25.7222 28.5295C29.4367 25.6994 34.4904 24 39.9991 24ZM36.9054 41.191C36.9949 44.5139 37.4543 47.3691 38.1241 49.4201C38.5008 50.5733 38.9197 51.3985 39.3186 51.9071C39.7272 52.4281 39.9673 52.4444 39.9991 52.4444C40.031 52.4444 40.271 52.4281 40.6797 51.9071C41.0786 51.3985 41.4975 50.5733 41.8741 49.4201C42.544 47.3691 43.0033 44.5139 43.0929 41.191H36.9054ZM29.3759 41.191C29.7468 46.3983 32.5336 50.527 36.3533 52.1467C36.0674 51.571 35.8127 50.932 35.5894 50.2483C34.8153 47.878 34.3277 44.7305 34.2378 41.191H29.3759ZM45.7604 41.191C45.6705 44.7305 45.183 47.878 44.4089 50.2483C44.1856 50.9319 43.9299 51.5702 43.6441 52.1458C47.464 50.5263 50.2515 46.3985 50.6224 41.191H45.7604ZM23.1875 41.191C23.5545 43.9983 25.2113 46.6109 27.8776 48.6424C28.3925 49.0346 28.9437 49.4017 29.526 49.7431C27.9071 47.341 26.9042 44.3736 26.7031 41.191H23.1875ZM53.2951 41.191C53.094 44.3738 52.0905 47.3409 50.4714 49.7431C51.054 49.4015 51.6056 49.0348 52.1207 48.6424C54.787 46.6109 56.4438 43.9983 56.8108 41.191H53.2951ZM29.526 30.2561C28.9435 30.5975 28.3926 30.9653 27.8776 31.3576C25.3017 33.3202 23.6688 35.8254 23.23 38.5243H26.724C26.9654 35.4493 27.9552 32.5865 29.526 30.2561ZM36.3533 27.8516C32.6031 29.4414 29.8481 33.4511 29.3976 38.5243H34.2448C34.3531 35.1007 34.8361 32.0583 35.5894 29.7517C35.8129 29.0674 36.0672 28.4277 36.3533 27.8516ZM39.9991 27.5556C39.9673 27.5556 39.7272 27.5719 39.3186 28.0929C38.9197 28.6015 38.5008 29.4267 38.1241 30.5799C37.4735 32.5721 37.0207 35.323 36.9132 38.5243H43.0851C42.9775 35.323 42.5248 32.5721 41.8741 30.5799C41.4975 29.4267 41.0786 28.6015 40.6797 28.0929C40.271 27.5719 40.031 27.5556 39.9991 27.5556ZM43.6441 27.8524C43.9302 28.4284 44.1854 29.0676 44.4089 29.7517C45.1622 32.0583 45.6452 35.1007 45.7535 38.5243H50.6007C50.1502 33.4509 47.3945 29.4422 43.6441 27.8524ZM50.4714 30.2561C52.0423 32.5865 53.0329 35.4491 53.2743 38.5243H56.7682C56.3295 35.8254 54.6966 33.3202 52.1207 31.3576C51.6055 30.9651 51.0541 30.5976 50.4714 30.2561Z"
+                                                fill="#00FF5D" />
+                                        </svg>
+                                        <div class="navigation-list__line"></div>
+                                    </li>
+                                    <li class="navigation-list__item navigation-list__item--home">
+                                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path
+                                                d="M60.8203 36.8828V54.2227H19.043V36.8828L39.9316 20.4453L60.8203 36.8828ZM28.123 39.1309V46.2656H36.0576V39.1309H28.123Z"
+                                                fill="#00FF5D" />
+                                        </svg>
+                                    </li>
+                                    <li class="navigation-list__item navigation-list__item--back">
+                                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M23.1113 39.5781H58.6669" stroke="#00FF5D"
+                                                stroke-width="3.55556" />
+                                            <path d="M35.0143 30.9876L23.1113 39.5781L35.0143 48.1686" stroke="#00FF5D"
+                                                stroke-width="3.55556" stroke-linejoin="bevel" />
+                                        </svg>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="conversation__chat chat">
+                            <div class="chat__timer timer" id="chatTimer">
+                                <div class="timer__track timer-track">
+                                    <div class="timer-track__progress" id="progressBar"></div>
+                                </div>
+                                <div class="timer__time timer-time">
+                                    <div class="timer-time__digits" id="minutes">01</div>
+                                    <span>:</span>
+                                    <div class="timer-time__digits" id="seconds">30</div>
+                                </div>
+                            </div>
+                            <div class="chat__inner">
+                                <div class="chat__init chat-init">
+                                    <div class="chat-init__text">
+                                        Начните диалог или дождитесь, когда напишет собеседник
+                                    </div>
+                                </div>
+                                <form class="chat__form chat-form" action="#" method="post">
+                                    <input class="chat-form__input" type="text" placeholder="Введите сообщение">
+                                    <button class="chat-form__button" type="submit">
+                                        <svg width="80" height="80" viewBox="0 0 80 80" fill="none"
+                                            xmlns="http://www.w3.org/2000/svg">
+                                            <path d="M56.8887 39.5781H21.3331" stroke="#00FF5D"
+                                                stroke-width="3.55556" />
+                                            <path d="M44.9857 30.9876L56.8887 39.5781L44.9857 48.1686" stroke="#00FF5D"
+                                                stroke-width="3.55556" stroke-linejoin="bevel" />
+                                        </svg>
+                                    </button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <div class="main__background background">
+                <picture class="background__img">
+                    <img src="images/background.png" alt="bg">
+                </picture>
+            </div>
+        </main>
+    </div>
+
+    <script src="js/jquery.js"></script>
+    <script src="js/swiper.js"></script>
+    <script src="js/fancybox.js"></script>
+    <script src="js/main.min.js"></script>
+</body>
+
+</html>
